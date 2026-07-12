@@ -1,2 +1,20 @@
-work/*/code.mem
-work/**/*.elf
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pytest_cache/
+
+# Cocotb / Icarus sim build artifacts
+sim_build/
+results.xml
+*.vcd
+*.fst
+
+# Virtual environment
+env/
+
+# Work outputs from Spike runs
+work/
+
+# Temp files
+xt2
