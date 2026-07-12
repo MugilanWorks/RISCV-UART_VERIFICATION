@@ -1,0 +1,6 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1752407281" />
+    <testcase name="uart_tx_test" classname="test_uart_tx" file="/home/mugilan/riscv-Mugilan6805/uart_tx/test_uart_tx.py" lineno="7" time="0.12340521812438965" sim_time_ns="5260.001" ratio_time="42623.813481679834" />
+  </testsuite>
+</testsuites>

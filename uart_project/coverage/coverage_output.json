@@ -1,0 +1,21 @@
+top:
+  cover_percentage: 100.0
+  coverage: 3
+  size: 3
+  type: <class 'cocotb_coverage.coverage.CoverItem'>
+top.tx:
+  cover_percentage: 100.0
+  coverage: 3
+  size: 3
+  type: <class 'cocotb_coverage.coverage.CoverItem'>
+top.tx.parity_mode:
+  at_least: 1
+  bins:_hits:
+    0: 1
+    1: 1
+    2: 1
+  cover_percentage: 100.0
+  coverage: 3
+  size: 3
+  type: <class 'cocotb_coverage.coverage.CoverPoint'>
+  weight: 1

@@ -1,0 +1,8 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1753514339" />
+    <testcase name="uart_tx_test" classname="uart_test" file="/home/mugilan/riscv-Mugilan6805/uart_project2/uart_test.py" lineno="38" time="1.6029717922210693" sim_time_ns="142310.001" ratio_time="88778.8554300235" />
+    <testcase name="uart_rx_test" classname="uart_test" file="/home/mugilan/riscv-Mugilan6805/uart_project2/uart_test.py" lineno="77" time="2.3998501300811768" sim_time_ns="143100.001" ratio_time="59628.72398000934" />
+    <testcase name="uart_coverage_summary" classname="uart_test" file="/home/mugilan/riscv-Mugilan6805/uart_project2/uart_test.py" lineno="109" time="0.07183670997619629" sim_time_ns="100.0010000000475" ratio_time="1392.0598539825069" />
+  </testsuite>
+</testsuites>

@@ -1,0 +1,46 @@
+uart_rx:
+  cover_percentage: 100.0
+  coverage: 7
+  size: 7
+  type: <class 'cocotb_coverage.coverage.CoverItem'>
+uart_rx.data:
+  at_least: 1
+  bins:_hits:
+    0: 2
+    1431655765: 2
+    2779096485: 2
+    2863311530: 2
+    4294967295: 2
+  cover_percentage: 100.0
+  coverage: 5
+  size: 5
+  type: <class 'cocotb_coverage.coverage.CoverPoint'>
+  weight: 1
+uart_rx.parity_error:
+  at_least: 1
+  bins:_hits:
+    0: 24
+    1: 6
+  cover_percentage: 100.0
+  coverage: 2
+  size: 2
+  type: <class 'cocotb_coverage.coverage.CoverPoint'>
+  weight: 1
+uart_tx:
+  cover_percentage: 100.0
+  coverage: 5
+  size: 5
+  type: <class 'cocotb_coverage.coverage.CoverItem'>
+uart_tx.data:
+  at_least: 1
+  bins:_hits:
+    0: 2
+    1431655765: 2
+    2779096485: 2
+    2863311530: 2
+    4294967295: 2
+  cover_percentage: 100.0
+  coverage: 5
+  size: 5
+  type: <class 'cocotb_coverage.coverage.CoverPoint'>
+  weight: 1
