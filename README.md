@@ -1,9 +1,6 @@
 # RISC-V UART Peripheral Verification
 
-**Institution:** College of Engineering Guindy, Anna University, Chennai — 600025  
-**Department:** Electronics and Communication Engineering  
-**Programme:** Summer Internship-I — June/July 2025  
-**Internship Partner:** [Shakti Processor Program, IIT Madras](https://shakti.org.in/) × [Vyoma Systems](https://vyomasystems.com/)
+Functional verification of the UART peripheral for the SHAKTI C-Class RISC-V processor using `cocotb` testbenches, functional coverage (`cocotb-coverage`), Icarus Verilog simulation, and Spike assembly tests.
 
 ---
 
